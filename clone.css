@@ -1,0 +1,16 @@
+nav{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+
+}
+.bars{
+    display: flex;
+    list-style-type:none;
+    gap: 14px;
+}
+
+.bc{
+   justify-content: center;
+   align-items: center;
+}
